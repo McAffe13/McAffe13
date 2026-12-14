@@ -42,24 +42,15 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
-    <img src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="McAffe13's GitHub stats" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="McAffe13's GitHub stats" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=McAffe13&layout=compact&theme=tokyonight&hide_border=true&langs_count=6">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=McAffe13&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top languages" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=McAffe13&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=McAffe13&theme=tokyonight&hide_border=true">
-    <img src="https://streak-stats.demolab.com?user=McAffe13&theme=default&hide_border=true" alt="GitHub streak" />
-  </picture>
+  <img src="https://streak-stats.demolab.com?user=McAffe13&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
