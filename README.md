@@ -43,8 +43,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" alt="McAffe13's GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
+    <img src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="McAffe13's GitHub stats" />
   </picture>
 </p>
 
