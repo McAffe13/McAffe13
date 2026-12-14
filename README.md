@@ -9,7 +9,7 @@
 <h1 align="center">Hi, I'm McAffe13</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&center=true&vCenter=true&width=480&lines=Kotlin+%C2%B7+Python+%C2%B7+JavaScript;Always+learning+something+new" alt="Kotlin, Python, JavaScript" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&center=true&vCenter=true&width=560&lines=Kotlin+%C2%B7+Python+%C2%B7+JavaScript;Always+learning+something+new" alt="Kotlin, Python, JavaScript" />
 </p>
 
 <p align="center">
@@ -39,34 +39,27 @@
 
 ---
 
-<h3 align="center">📌 Projects</h3>
-
-<p align="center">
-  <a href="https://github.com/McAffe13/Minecraft-Status">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=McAffe13&repo=Minecraft-Status&theme=tokyonight&hide_border=true" alt="Minecraft-Status" />
-  </a>
-  <a href="https://github.com/McAffe13/Aufname-App">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=McAffe13&repo=Aufname-App&theme=tokyonight&hide_border=true" alt="Aufname-App" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/McAffe13/GermanLanguagePack">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=McAffe13&repo=GermanLanguagePack&theme=tokyonight&hide_border=true" alt="GermanLanguagePack" />
-  </a>
-</p>
-
----
-
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="McAffe13's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=McAffe13&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true">
+    <img src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" alt="McAffe13's GitHub stats" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=McAffe13&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=McAffe13&layout=compact&theme=tokyonight&hide_border=true&langs_count=6">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=McAffe13&layout=compact&theme=default&hide_border=true&langs_count=6" alt="Top languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=McAffe13&theme=tokyonight&hide_border=true">
+    <img src="https://streak-stats.demolab.com?user=McAffe13&theme=default&hide_border=true" alt="GitHub streak" />
+  </picture>
 </p>
 
 ---
