@@ -1,12 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-    <img src="assets/banner-light.png" alt="McAffe13 banner" width="100%">
-  </picture>
-</p>
-
-<h1 align="center">Hi, I'm McAffe13</h1>
+<h1 align="center">Hi, I'm McAffe13 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&center=true&vCenter=true&width=560&lines=Kotlin+%C2%B7+Python+%C2%B7+JavaScript;Always+learning+something+new" alt="Kotlin, Python, JavaScript" />
