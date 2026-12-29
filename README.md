@@ -47,4 +47,14 @@
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/McAffe13/McAffe13/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/McAffe13/McAffe13/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/McAffe13/McAffe13/output/github-snake-dark.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+---
+
 <p align="center"><i>Thanks for stopping by 👋</i></p>
