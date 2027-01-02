@@ -1,37 +1,35 @@
-<h1 align="center">Hi, I'm McAffe13 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&center=true&vCenter=true&width=560&lines=Kotlin+%C2%B7+Python+%C2%B7+JavaScript;Always+learning+something+new" alt="Kotlin, Python, JavaScript" />
+  <img src="./profile/header.svg" width="100%" alt="McAffe13, building McAffen. Kotlin, Python, JavaScript, HTML and CSS." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=McAffe13&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/McAffe13?label=Followers&style=flat-square&logo=github&color=0e75b6" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/McAffe13?label=Followers&style=for-the-badge&logo=github&color=7AA2F7&labelColor=16161e" alt="GitHub followers" />
+  <img src="https://komarev.com/ghpvc/?username=McAffe13&label=Profile+views&color=BB9AF7&style=for-the-badge" alt="Profile views" />
 </p>
 
----
+<h3 align="center">🏢 Project</h3>
 
-<h3 align="center">🛠️ Tech Stack</h3>
+<p align="center">Currently working on <a href="https://mcaffen.de"><b>McAffen</b></a>.</p>
 
 <p align="center">
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  </a>
+  ⛏️ Minecraft server and plugins<br />
+  🎮 Roblox game ideas<br />
+  🌐 Websites and tools
 </p>
 
----
+<h3 align="center">🛠️ Languages</h3>
 
-<h3 align="center">📊 GitHub Stats</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,python,js,html,css&theme=dark" alt="Kotlin, Python, JavaScript, HTML and CSS" />
+</p>
+
+<h3 align="center">🧰 Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=idea,vscode,git&theme=dark" alt="IntelliJ IDEA, VS Code and Git" />
+</p>
+
+<h3 align="center">📊 GitHub Statistics</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=McAffe13&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="McAffe13's GitHub stats" />
@@ -45,8 +43,6 @@
   <img src="https://streak-stats.demolab.com?user=McAffe13&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
----
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/McAffe13/McAffe13/output/github-snake-dark.svg" />
@@ -55,6 +51,4 @@
   </picture>
 </p>
 
----
-
-<p align="center"><i>Thanks for stopping by 👋</i></p>
+<p align="center"><i>Thanks for stopping by 👋 Keep building. Keep learning.</i></p>
